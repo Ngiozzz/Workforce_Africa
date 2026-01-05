@@ -1,0 +1,47 @@
+# ==========================
+# 👇 Python Environment
+# ==========================
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
+
+# ==========================
+# 👇 Environment Variables / Secrets
+# ==========================
+.env
+.env.*
+!.env.example
+secrets/
+
+# ==========================
+# 👇 Data & Output Files (private / generated)
+# ==========================
+data/
+outputs/
+reports/
+
+# Spreadsheet & data exports
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.tsv
+
+# ==========================
+# 👇 Logs / Temp Files
+# ==========================
+*.log
+*.tmp
+*.bak
+*.swp
+
+# ==========================
+# 👇 OS / Editor Files
+# ==========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

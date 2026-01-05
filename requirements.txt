@@ -1,0 +1,16 @@
+pandas
+openpyxl
+pywin32
+requests
+msal
+python-dotenv
+numpy
+python-docx
+bs4
+scikit-learn
+ipykernel
+colorama
+jupyter
+azure-identity
+tqdm
+msgraph-core
